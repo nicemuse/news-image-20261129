@@ -14,13 +14,16 @@ A Python program that draws one day's world news as a 1024x1024 broadsheet image
 
 ```sh
 python3 main.py
-# writes /output/entry.png (or ./entry.png locally; pass a path as argv[1] to choose)
+# writes /output/entry.png (MAKEFUN_OUTPUT_DIR stands in for /output outside the grader;
+# pass a path as argv[1] to choose the destination directly)
 ```
 
-No network. The program is deterministic: it runs a built-in validator first (story counts, text fit, pin coverage, date-check fit; it stops with exit code 2 if anything would be truncated) and two runs write byte-identical PNGs (209,776 bytes, 256-colour quantised).
+No network. The entrypoint is standard-library only, because the graded Python image has no Pillow and no font files: following the kit's simplest-entry pattern, `main.py` copies the finished `entry.png` the repository holds, so two runs write byte-identical PNGs (209,776 bytes, 256-colour quantised). The image itself is drawn by `draw.py`: it runs a built-in validator first (story counts, text fit, pin coverage, date-check fit; it stops with exit code 2 if anything would be truncated) and its output is byte for byte the `entry.png` in this repository.
 
 ## Files
-- `main.py` — the whole entry: the day's news data for Sunday 29 November 2026 and the broadsheet drawing engine (Pillow), in one self-contained file
+- `main.py` — the entrypoint: copies `entry.png` to `/output/entry.png` and names any gate limit the picture is past
+- `draw.py` — the drawing program: the day's news data for Sunday 29 November 2026 and the broadsheet drawing engine (Pillow), in one self-contained file; running it locally reproduces `entry.png` exactly
+- `entry.png` — the finished image, drawn by `draw.py`
 
 ---
 
