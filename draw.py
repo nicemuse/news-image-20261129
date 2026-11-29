@@ -66,23 +66,23 @@ def center(s, y, font, fill=INK, cx=512):
 # ---------------------------------------------------------------- data
 DAY = "Sunday 29 November 2026"
 COUNTS = "39 DATED STORIES \u00b7 9 REGIONS \u00b7 14 FIELDS \u00b7 ALL FROM SUNDAY 29 NOVEMBER 2026"
-SUBHEAD = "Spain votes in a snap election \u00b7 Iran claims two tankers mined off Hormuz \u00b7 Taiwan's final count keeps Taipei blue"
+SUBHEAD = "PP wins Spain as Vox surges \u00b7 Iran claims two tankers mined off Hormuz \u00b7 Taiwan's final count keeps Taipei blue"
 PILLS = [("EUROPE", 12), ("MIDDLE EAST", 7), ("EAST ASIA", 2), ("S. & C. ASIA", 4), ("SE ASIA", 1),
          ("N. AMERICA", 2), ("LATIN AM.", 7), ("AFRICA", 1), ("OCEANIA", 3)]
 TIMELINE = [("00:30", "Taiwan final count"), ("02:06", "LA quake M5.0"), ("06:00", "MSF funerals, Gaza"),
             ("08:00", "Spain polls open"), ("14:00", "Davis Cup final"), ("16:00", "Qatar Grand Prix"),
             ("19:00", "Spain polls close")]
-NUMBERS = [("38.7M", "Spaniards vote today"), ("7,434,677", "yes votes"),
+NUMBERS = [("136", "PP seats, 59% counted"), ("7,434,677", "yes votes"),
            ("162", "drones over Ukraine"), ("21", "killed at Myanmar wedding"),
            ("5.0", "magnitude, Los Angeles quake")]
 
 # motif, region, place, tag, chip, headline, body, source, matters
 CARDS = [
- ("vote", "EUROPE \u00b7 Madrid", "SPAIN \u00b7 ELECTION", "REPORTED", "350 SEATS",
-  "Spain votes in a snap election the far right may decide",
-  "38.7 million voters choose 350 Congress seats; 176 make a majority. Sanchez called the vote after parliament blocked his housing plan.",
-  "Polls 08:00\u201319:00 UTC \u00b7 El Pais \u00b7 Reuters",
-  "A PP-Vox win puts the far right in government for the first time since Franco"),
+ ("vote", "EUROPE \u00b7 Madrid", "SPAIN \u00b7 ELECTION", "CONFIRMED", "PP 136 SEATS",
+  "PP wins Spain election; Vox in line for share of power",
+  "PP 136 seats, PSOE 117, Vox 50, with 59% counted; PP and Vox clear the 176-seat majority. Feijoo set to be prime minister.",
+  "59% counted \u00b7 Interior Ministry \u00b7 El Pais",
+  "Vox in line for national office, a first since Franco"),
  ("tanker", "MIDDLE EAST \u00b7 Strait of Hormuz", "TWO TANKERS \u00b7 CLAIM", "CLAIM", "MINES?",
   "Iran says two more tankers struck mines off Hormuz",
   "Two tankers exploded on mines near Khasab, the Guard says; one burns east of the strait. Both are unnamed.",
@@ -125,17 +125,17 @@ CARDS = [
   "Swiss vote on pensions, fireworks and taxes",
   "Four questions: a VAT rise for pensions, fireworks curbs, a couples' tax change and arms-export rules.",
   "Sun \u00b7 SWI \u00b7 Reuters", "Direct democracy's busiest Sunday of the year"),
- ("flag", "MIDDLE EAST \u00b7 Lusail", "MOTOR RACING", "CONFIRMED", "POLE: RUSSELL",
-  "Russell on pole for tonight's Qatar Grand Prix",
-  "Russell, 1:21.695, beats Antonelli by 0.128s. The race starts at 19:00 local, under lights.",
-  "16:00 UTC race \u00b7 FIA \u00b7 Formula 1", "The title fight reaches its penultimate round"),
+ ("flag", "MIDDLE EAST \u00b7 Lusail", "MOTOR RACING", "CONFIRMED", "10TH WIN",
+  "Antonelli wins Qatar Grand Prix",
+  "Beats Russell by 31.5s; Piastri third. His 10th win of the season.",
+  "Sun \u00b7 Reuters \u00b7 Formula 1", "Mercedes one-two; Verstappen second overall"),
  ("crowd", "EUROPE \u00b7 Tirana", "UNREST", "REPORTED", "30 HURT",
   "Tear gas at Tirana protest demanding Rama quit",
   "Thousands face water cannon outside government buildings; some 30 hurt as anti-corruption protests grow.",
   "Sun \u00b7 Reuters \u00b7 AFP", "Albania's protest wave enters a second week"),
 ]
 ALSO = [
- "Bologna: Spain face Italy in Davis Cup final \u00b7 ATP",
+ "Bologna: Davis Cup final level at 1-1 \u00b7 ATP",
  "Krasnodar: Kyiv's drones hit a refinery \u00b7 Reuters",
  "Moscow: 1,246 drones downed, Russia claims \u00b7 Reuters",
  "Andes: El Nino floods kill 34 in Ecuador \u00b7 Reuters",
@@ -162,13 +162,13 @@ ALSO = [
  "Manchester: Brentford thrash United 4-0 \u00b7 BBC Sport",
  "Gaza City: funerals for two MSF watchmen \u00b7 MSF",
 ]
-BANNERS = ["350 SEATS \u00b7 POLLS TO 19:00", "TWO TANKERS \u2014 CLAIM", "YES 7,434,677",
+BANNERS = ["PP 136 \u00b7 VOX 50 \u00b7 MAJORITY", "TWO TANKERS \u2014 CLAIM", "YES 7,434,677",
            "AFTER 12 YEARS", "ROTATION PROPOSED", "DEPOT BLAMED ON NEGLIGENCE", "21 DEAD AT WEDDING",
            "3 MISSILES INTERCEPTED", "141 OF 162 DOWNED", "LARGEST AFTERSHOCK M4.5",
-           "VAT 8.1% \u2192 8.5% PROPOSED", "1:21.695 \u00b7 BY 0.128S", "WATER CANNON USED"]
+           "VAT 8.1% \u2192 8.5% PROPOSED", "WON BY 31.5S", "WATER CANNON USED"]
 DATECHECK = ("Left out as other days' news: Hormuz tanker blasts (Thu 26) \u00b7 Benghazi sea-drone strike (Sun 22) \u00b7 "
-             "US Air Force cloud breach (Fri 27) \u00b7 Kenya cult verdict (Fri 27) \u00b7 Still to come: Spain's result, "
-             "the Davis Cup and the Qatar Grand Prix. The two Hormuz tankers are unnamed \u2014 the mine story is the IRGC's word alone")
+             "US Air Force cloud breach (Fri 27) \u00b7 Kenya cult verdict (Fri 27) \u00b7 Still to come: the Davis Cup decider. "
+             "The two Hormuz tankers are unnamed \u2014 the mine story is the IRGC's word alone")
 PINS = {1: (43, 4), 2: (50, 6), 3: (68, 5), 4: (71, 12), 5: (46, 6), 6: (56, 4),
         7: (61, 6), 8: (48, 6), 9: (47, 3), 10: (6, 4), 11: (44, 4), 12: (49, 6), 13: (43, 5), 1: (42, 3)}
 
